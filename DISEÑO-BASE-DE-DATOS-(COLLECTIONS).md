@@ -170,22 +170,6 @@
     };
 ```
 
-### Documents
-
-```javascript
-    var doc = {
-        _id: //idMongo,
-        record: //record al que pertenecen,
-        doc: {
-             title: //titulo del documento (único para el record),
-             theme: //tema del editor tras último cambio, 
-             mode: //tema del editor tras el último cambio,
-             value: //último estado del contenido del editor
-        },
-        start: //(boolean) (True)? comienzo grabación : se ha creado durante la grabación 
-               //o es el estado final de otro inicial.
-    };
-```
 
 ### Relations
 
@@ -256,22 +240,4 @@ Las relaciones se traducen en contactos.
         contextId: //id del canal o de la lección a la que se han subscrito,
         user_id: //id del usuario
     };
-```
-
-### Notifications
-
-```javascript
-    var notification = {
-        _id: //idMongo,
-        userToNotify: //username,
-        userGenerator: //username || unknown,
-        message: ,
-        ObjNotificated: {
-             title: //puede ser titulo de un canal, titulo de un record,
-             id: //canalId, recordId.
-        }
-    };
-
-//el mensaje sería {{userGenerator}} + {{message}} + {{object}}
-
 ```
