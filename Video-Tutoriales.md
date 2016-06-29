@@ -1,0 +1,24 @@
+A continuación los enlaces de los video tutoriales creados como documentación para el producto: 
+https://www.youtube.com/watch?v=QMyajwNo3b8
+https://www.youtube.com/watch?v=uqgWCiejgXM
+https://www.youtube.com/watch?v=B6wJ14IPqoU
+https://www.youtube.com/watch?v=WMQz4lwYGCU
+https://www.youtube.com/watch?v=tFA41xrcGlU
+https://www.youtube.com/watch?v=v9kA_PpxoME
+https://www.youtube.com/watch?v=driBJ-LyvD4
+https://www.youtube.com/watch?v=KzelhogdWz4
+https://www.youtube.com/watch?v=epDHxkhJB1M
+https://www.youtube.com/watch?v=IMJswwfTgfs
+https://www.youtube.com/watch?v=jWxR_F5SRr0
+https://www.youtube.com/watch?v=gZT679jlDVc
+https://www.youtube.com/watch?v=4H8eqQ82CDw
+https://www.youtube.com/watch?v=jrd5GRfUq0A
+https://www.youtube.com/watch?v=lyq8SapMUTY
+https://www.youtube.com/watch?v=OCfmpNfBH2Y
+https://www.youtube.com/watch?v=Ds-TkabK-Xo
+https://www.youtube.com/watch?v=UQ4LA7pMjsE
+https://www.youtube.com/watch?v=Y_RA_IQUorY
+https://www.youtube.com/watch?v=G7kOPIwtiXM
+https://www.youtube.com/watch?v=oZEIx3xMaTc
+https://www.youtube.com/watch?v=pE7Z45vs6pw
+https://www.youtube.com/watch?v=pE7Z45vs6pw
